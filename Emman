@@ -1,0 +1,10 @@
+local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/xHeptc/Kavo-UI-Library/main/source.lua"))()
+
+local Window = Library.CreateLib("test", "DarkTheme")
+
+local Tab = Window:NewTab("test")
+local Section = Tab:NewSection("Test")
+
+Section:NewLabel("test")
+Section:NewButton("grow a garden", "hub", function()https://pastebin.com/raw/Avtr0GWR
+end)
